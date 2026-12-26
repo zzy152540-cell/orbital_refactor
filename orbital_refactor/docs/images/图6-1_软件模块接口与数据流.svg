@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="520" viewBox="0 0 1800 520">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L9,3 L0,6 Z" fill="#333333"/>
+    </marker>
+    <style>
+      .title { font: 700 27px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #222222; }
+      .group-title { font: 600 20px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #333333; }
+      .head { font: 600 18px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #222222; }
+      .text { font: 17px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #333333; }
+      .group { fill: #fafafa; stroke: #b7b7b7; stroke-width: 1.5; rx: 8; }
+      .item { fill: #ffffff; stroke: #c9c9c9; stroke-width: 1.2; rx: 6; }
+      .arrow { fill: none; stroke: #333333; stroke-width: 1.9; marker-end: url(#arrow); }
+      .feedback { fill: none; stroke: #555555; stroke-width: 1.6; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1800" height="520" fill="#ffffff"/>
+  <text x="900" y="36" text-anchor="middle" class="title">软件模块接口与数据流</text>
+
+  <!-- 任务输入 -->
+  <g transform="translate(30,218)">
+    <rect class="item" width="185" height="72"/>
+    <text x="92.5" y="43" text-anchor="middle" class="head">任务配置与外部输入</text>
+  </g>
+  <path class="arrow" d="M215,254 H254"/>
+
+  <!-- 场景与观测处理 -->
+  <g transform="translate(260,65)">
+    <rect class="group" width="300" height="380"/>
+    <text x="16" y="30" class="group-title">场景与观测处理</text>
+    <rect class="item" x="25" y="56" width="250" height="70"/>
+    <text x="150" y="98" text-anchor="middle" class="text">场景与轨道动力学</text>
+    <path class="arrow" d="M150,126 V154"/>
+    <rect class="item" x="25" y="160" width="250" height="70"/>
+    <text x="150" y="190" text-anchor="middle" class="text">三模态原始观测</text>
+    <text x="150" y="214" text-anchor="middle" class="text">生成/接入</text>
+    <path class="arrow" d="M150,230 V258"/>
+    <rect class="item" x="25" y="264" width="250" height="78"/>
+    <text x="150" y="297" text-anchor="middle" class="text">目标检测与</text>
+    <text x="150" y="321" text-anchor="middle" class="text">标准量测形成</text>
+  </g>
+  <path class="arrow" d="M560,254 H604"/>
+
+  <!-- 单星状态感知 -->
+  <g transform="translate(610,48)">
+    <rect class="group" width="425" height="414"/>
+    <text x="16" y="30" class="group-title">单星状态感知</text>
+    <rect class="item" x="46" y="52" width="333" height="62"/>
+    <text x="212.5" y="90" text-anchor="middle" class="text">目标初始化与航迹管理</text>
+    <path class="arrow" d="M212.5,114 V137"/>
+    <rect class="item" x="46" y="143" width="333" height="62"/>
+    <text x="212.5" y="181" text-anchor="middle" class="text">概率状态与类脑状态预测</text>
+    <path class="arrow" d="M212.5,205 V228"/>
+    <rect class="item" x="46" y="234" width="333" height="62"/>
+    <text x="212.5" y="272" text-anchor="middle" class="text">观测评价与多模态融合</text>
+    <path class="arrow" d="M212.5,296 V319"/>
+    <rect class="item" x="92" y="325" width="241" height="62"/>
+    <text x="212.5" y="363" text-anchor="middle" class="text">节点局部估计</text>
+    <path class="feedback" d="M333,356 C397,356 397,174 385,174"/>
+  </g>
+  <path class="arrow" d="M1035,254 H1079"/>
+
+  <!-- 多星协同处理 -->
+  <g transform="translate(1085,65)">
+    <rect class="group" width="330" height="380"/>
+    <text x="16" y="30" class="group-title">多星协同处理</text>
+    <rect class="item" x="25" y="56" width="280" height="70"/>
+    <text x="165" y="98" text-anchor="middle" class="text">节点报告与协同消息</text>
+    <path class="arrow" d="M165,126 V154"/>
+    <rect class="item" x="25" y="160" width="280" height="70"/>
+    <text x="165" y="190" text-anchor="middle" class="text">相关性管理与</text>
+    <text x="165" y="214" text-anchor="middle" class="text">协同更新</text>
+    <path class="arrow" d="M165,230 V258"/>
+    <rect class="item" x="25" y="264" width="280" height="78"/>
+    <text x="165" y="297" text-anchor="middle" class="text">链路评价与</text>
+    <text x="165" y="321" text-anchor="middle" class="text">拓扑决策</text>
+    <path class="feedback" d="M305,303 C325,303 325,91 311,91"/>
+  </g>
+  <path class="arrow" d="M1415,254 H1459"/>
+
+  <!-- 结果服务 -->
+  <g transform="translate(1465,65)">
+    <rect class="group" width="305" height="380"/>
+    <text x="16" y="30" class="group-title">结果服务</text>
+    <rect class="item" x="25" y="56" width="255" height="70"/>
+    <text x="152.5" y="98" text-anchor="middle" class="text">状态与诊断结果</text>
+    <path class="arrow" d="M152.5,126 V154"/>
+    <rect class="item" x="25" y="160" width="255" height="70"/>
+    <text x="152.5" y="202" text-anchor="middle" class="text">记录与在线发布</text>
+    <path class="arrow" d="M152.5,230 V258"/>
+    <rect class="item" x="25" y="264" width="255" height="78"/>
+    <text x="152.5" y="297" text-anchor="middle" class="text">可视化与</text>
+    <text x="152.5" y="321" text-anchor="middle" class="text">离线回放</text>
+  </g>
+</svg>

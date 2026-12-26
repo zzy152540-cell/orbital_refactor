@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="260" viewBox="0 0 1400 260" role="img" aria-labelledby="title desc">
+  <title id="title">卫星状态感知软件典型使用流程</title>
+  <desc id="desc">配置实验参数、运行后台仿真、生成回放记录、打开综合回放、复核并保留结果。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#333333"/>
+    </marker>
+    <style>
+      .title { font: 700 28px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #222222; text-anchor: middle; }
+      .box { fill: #ffffff; stroke: #333333; stroke-width: 2; }
+      .box-title { font: 600 20px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #222222; text-anchor: middle; }
+      .box-text { font: 400 15px "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #555555; text-anchor: middle; }
+      .arrow { fill: none; stroke: #333333; stroke-width: 2; marker-end: url(#arrow); }
+    </style>
+  </defs>
+
+  <rect width="1400" height="260" fill="#ffffff"/>
+  <text class="title" x="700" y="42">卫星状态感知软件典型使用流程</text>
+
+  <rect class="box" x="40" y="88" width="230" height="110"/>
+  <text class="box-title" x="155" y="130">配置实验参数</text>
+  <text class="box-text" x="155" y="165">场景、量测、滤波与输出</text>
+
+  <path class="arrow" d="M 270 143 H 315"/>
+
+  <rect class="box" x="320" y="88" width="230" height="110"/>
+  <text class="box-title" x="435" y="130">运行后台仿真</text>
+  <text class="box-text" x="435" y="165">传播、观测与状态估计</text>
+
+  <path class="arrow" d="M 550 143 H 595"/>
+
+  <rect class="box" x="600" y="88" width="230" height="110"/>
+  <text class="box-title" x="715" y="130">生成回放记录</text>
+  <text class="box-text" x="715" y="165">帧数据与配置快照</text>
+
+  <path class="arrow" d="M 830 143 H 875"/>
+
+  <rect class="box" x="880" y="88" width="230" height="110"/>
+  <text class="box-title" x="995" y="130">打开综合回放</text>
+  <text class="box-text" x="995" y="165">查看轨迹、观测与误差</text>
+
+  <path class="arrow" d="M 1110 143 H 1155"/>
+
+  <rect class="box" x="1160" y="88" width="200" height="110"/>
+  <text class="box-title" x="1260" y="130">复核并保留结果</text>
+  <text class="box-text" x="1260" y="165">保存记录或执行验收</text>
+</svg>

@@ -1,0 +1,449 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="873.54pt" height="457.704pt" viewBox="0 0 873.54 457.704" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-04T19:11:36.326385</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 457.704 
+L 873.54 457.704 
+L 873.54 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 675.594 339.732 
+L 675.594 387.9648 
+L 238.68 387.9648 
+" clip-path="url(#p3793afef84)" style="fill: none; stroke-dasharray: 6.105,2.64; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 1.65"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 41.476384 102.726 
+Q 62.353086 102.726 81.329131 102.726 
+" clip-path="url(#p3793afef84)" style="fill: none; stroke: #334155; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 75.329131 99.726 
+L 81.329131 102.726 
+L 75.329131 105.726 
+z
+" clip-path="url(#p3793afef84)" style="fill: #334155; stroke: #334155; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 240.680459 102.726 
+Q 290.295847 102.726 338.010578 102.726 
+" clip-path="url(#p3793afef84)" style="fill: none; stroke: #3979bd; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 332.010578 99.726 
+L 338.010578 102.726 
+L 332.010578 105.726 
+z
+" clip-path="url(#p3793afef84)" style="fill: #3979bd; stroke: #3979bd; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 497.360459 102.726 
+Q 546.975847 102.726 594.690578 102.726 
+" clip-path="url(#p3793afef84)" style="fill: none; stroke: #c47a19; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 588.690578 99.726 
+L 594.690578 102.726 
+L 588.690578 105.726 
+z
+" clip-path="url(#p3793afef84)" style="fill: #c47a19; stroke: #c47a19; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 675.315 142.14655 
+Q 675.315 202.519027 675.315 260.990846 
+" clip-path="url(#p3793afef84)" style="fill: none; stroke: #b84a4a; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 678.315 254.990846 
+L 675.315 260.990846 
+L 672.315 254.990846 
+z
+" clip-path="url(#p3793afef84)" style="fill: #b84a4a; stroke: #b84a4a; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 642.875716 64.333175 
+Q 546.976026 11.591389 452.741753 63.416139 
+" clip-path="url(#p3793afef84)" style="fill: none; stroke: #3a8f66; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 459.444814 63.153499 
+L 452.741753 63.416139 
+L 456.553477 57.896107 
+z
+" clip-path="url(#p3793afef84)" style="fill: #3a8f66; stroke: #3a8f66; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 596.589541 288.83808 
+Q 546.974153 288.83808 499.259422 288.83808 
+" clip-path="url(#p3793afef84)" style="fill: none; stroke: #3a8f66; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 505.259422 291.83808 
+L 499.259422 288.83808 
+L 505.259422 285.83808 
+z
+" clip-path="url(#p3793afef84)" style="fill: #3a8f66; stroke: #3a8f66; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 418.635 262.88945 
+Q 418.635 202.516973 418.635 144.045154 
+" clip-path="url(#p3793afef84)" style="fill: none; stroke: #3a8f66; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 415.635 150.045154 
+L 418.635 144.045154 
+L 421.635 150.045154 
+z
+" clip-path="url(#p3793afef84)" style="fill: #3a8f66; stroke: #3a8f66; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 497.360459 319.52412 
+Q 546.975847 319.52412 594.690578 319.52412 
+" clip-path="url(#p3793afef84)" style="fill: none; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #b84a4a; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 588.690578 316.52412 
+L 594.690578 319.52412 
+L 588.690578 322.52412 
+z
+" clip-path="url(#p3793afef84)" style="fill: #b84a4a; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #b84a4a; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 161.955 142.14655 
+Q 161.955 202.519027 161.955 260.990846 
+" clip-path="url(#p3793afef84)" style="fill: none; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 164.955 254.990846 
+L 161.955 260.990846 
+L 158.955 254.990846 
+z
+" clip-path="url(#p3793afef84)" style="fill: #64748b; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 237.300411 386.519347 
+Q 215.663632 363.849587 195.339131 342.554754 
+" clip-path="url(#p3793afef84)" style="fill: none; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 197.311544 348.966431 
+L 195.339131 342.554754 
+L 201.65192 344.82383 
+z
+" clip-path="url(#p3793afef84)" style="fill: #64748b; stroke-dasharray: 6.29,2.72; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 90.81 142.3656 
+L 233.1 142.3656 
+Q 240.912 142.3656 240.912 134.604 
+L 240.912 70.848 
+Q 240.912 63.0864 233.1 63.0864 
+L 90.81 63.0864 
+Q 82.998 63.0864 82.998 70.848 
+L 82.998 134.604 
+Q 82.998 142.3656 90.81 142.3656 
+z
+" clip-path="url(#p3793afef84)" style="fill: #f1f5f9; stroke: #64748b; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 347.49 142.3656 
+L 489.78 142.3656 
+Q 497.592 142.3656 497.592 134.604 
+L 497.592 70.848 
+Q 497.592 63.0864 489.78 63.0864 
+L 347.49 63.0864 
+Q 339.678 63.0864 339.678 70.848 
+L 339.678 134.604 
+Q 339.678 142.3656 347.49 142.3656 
+z
+" clip-path="url(#p3793afef84)" style="fill: #eaf3ff; stroke: #3979bd; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 604.17 142.3656 
+L 746.46 142.3656 
+Q 754.272 142.3656 754.272 134.604 
+L 754.272 70.848 
+Q 754.272 63.0864 746.46 63.0864 
+L 604.17 63.0864 
+Q 596.358 63.0864 596.358 70.848 
+L 596.358 134.604 
+Q 596.358 142.3656 604.17 142.3656 
+z
+" clip-path="url(#p3793afef84)" style="fill: #fff4df; stroke: #c47a19; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 90.81 341.9496 
+L 233.1 341.9496 
+Q 240.912 341.9496 240.912 334.188 
+L 240.912 270.432 
+Q 240.912 262.6704 233.1 262.6704 
+L 90.81 262.6704 
+Q 82.998 262.6704 82.998 270.432 
+L 82.998 334.188 
+Q 82.998 341.9496 90.81 341.9496 
+z
+" clip-path="url(#p3793afef84)" style="fill: #f1f5f9; stroke: #64748b; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 347.49 341.9496 
+L 489.78 341.9496 
+Q 497.592 341.9496 497.592 334.188 
+L 497.592 270.432 
+Q 497.592 262.6704 489.78 262.6704 
+L 347.49 262.6704 
+Q 339.678 262.6704 339.678 270.432 
+L 339.678 334.188 
+Q 339.678 341.9496 347.49 341.9496 
+z
+" clip-path="url(#p3793afef84)" style="fill: #eaf8f0; stroke: #3a8f66; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 604.17 341.9496 
+L 746.46 341.9496 
+Q 754.272 341.9496 754.272 334.188 
+L 754.272 270.432 
+Q 754.272 262.6704 746.46 262.6704 
+L 604.17 262.6704 
+Q 596.358 262.6704 596.358 270.432 
+L 596.358 334.188 
+Q 596.358 341.9496 604.17 341.9496 
+z
+" clip-path="url(#p3793afef84)" style="fill: #fff0f0; stroke: #b84a4a; stroke-width: 1.8; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 271.602 443.9592 
+L 763.2 443.9592 
+Q 768.78 443.9592 768.78 438.4152 
+L 768.78 411.804 
+Q 768.78 406.26 763.2 406.26 
+L 271.602 406.26 
+Q 266.022 406.26 266.022 411.804 
+L 266.022 438.4152 
+Q 266.022 443.9592 271.602 443.9592 
+z
+" clip-path="url(#p3793afef84)" style="fill: #f8fafc; stroke: #cbd5e1; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #172033; font: 17px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="161.955" y="95.432601" transform="rotate(-0 161.955 95.432601)">候选</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #475569; font: 11.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="161.955" y="121.610232" transform="rotate(-0 161.955 121.610232)">累积观测并执行确认</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #172033; font: 17px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="418.635" y="95.432601" transform="rotate(-0 418.635 95.432601)">跟踪</text>
+   </g>
+   <g id="text_4">
+    <text style="fill: #475569; font: 11.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="418.635" y="121.610232" transform="rotate(-0 418.635 121.610232)">双状态预测与融合更新</text>
+   </g>
+   <g id="text_5">
+    <text style="fill: #172033; font: 17px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="675.315" y="95.432601" transform="rotate(-0 675.315 95.432601)">滑行</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #475569; font: 11.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="675.315" y="121.610232" transform="rotate(-0 675.315 121.610232)">仅预测并增大不确定性</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #172033; font: 17px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="161.955" y="295.016601" transform="rotate(-0 161.955 295.016601)">退出</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #475569; font: 11.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="161.955" y="321.194232" transform="rotate(-0 161.955 321.194232)">停止更新并归档航迹</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #172033; font: 17px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="418.635" y="295.016601" transform="rotate(-0 418.635 295.016601)">重捕获</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #475569; font: 11.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="418.635" y="321.194232" transform="rotate(-0 418.635 321.194232)">重新关联并连续确认</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #172033; font: 17px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="675.315" y="295.016601" transform="rotate(-0 675.315 295.016601)">丢失</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #475569; font: 11.5px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="675.315" y="321.194232" transform="rotate(-0 675.315 321.194232)">扩大搜索并等待观测</text>
+   </g>
+   <g id="patch_19">
+    <path d="M 31.104 109.9332 
+C 33.027783 109.9332 34.873032 109.173804 36.233353 107.82226 
+C 37.593673 106.470716 38.358 104.637372 38.358 102.726 
+C 38.358 100.814628 37.593673 98.981284 36.233353 97.62974 
+C 34.873032 96.278196 33.027783 95.5188 31.104 95.5188 
+C 29.180217 95.5188 27.334968 96.278196 25.974647 97.62974 
+C 24.614327 98.981284 23.85 100.814628 23.85 102.726 
+C 23.85 104.637372 24.614327 106.470716 25.974647 107.82226 
+C 27.334968 109.173804 29.180217 109.9332 31.104 109.9332 
+z
+" clip-path="url(#p3793afef84)" style="fill: #334155; stroke: #334155; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_13">
+    <text style="fill: #475569; font: 11.2px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="517.68" y="428.193975" transform="rotate(-0 517.68 428.193975)">滑行和丢失阶段不构造虚假观测；轨道状态失去物理合理性时直接退出</text>
+   </g>
+   <g id="text_14">
+    <g id="patch_20">
+     <path d="M 27.93 96.416681 
+L 86.73 96.416681 
+Q 88.494 96.416681 88.494 94.652681 
+L 88.494 72.545719 
+Q 88.494 70.781719 86.73 70.781719 
+L 27.93 70.781719 
+Q 26.166 70.781719 26.166 72.545719 
+L 26.166 94.652681 
+Q 26.166 96.416681 27.93 96.416681 
+z
+" style="fill: #ffffff; opacity: 0.96"/>
+    </g>
+    <text style="fill: #334155; font: 9.8px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(37.73 80.379594)">初始定轨</text>
+    <text style="fill: #334155; font: 9.8px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(27.93 92.216462)">形成可行初值</text>
+   </g>
+   <g id="text_15">
+    <g id="patch_21">
+     <path d="M 241.416 91.756631 
+L 338.616 91.756631 
+Q 340.56 91.756631 340.56 89.812631 
+L 340.56 78.494569 
+Q 340.56 76.550569 338.616 76.550569 
+L 241.416 76.550569 
+Q 239.472 76.550569 239.472 78.494569 
+L 239.472 89.812631 
+Q 239.472 91.756631 241.416 91.756631 
+z
+" style="fill: #ffffff; opacity: 0.96"/>
+    </g>
+    <text style="fill: #3979bd; font: 10.8px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="290.016" y="87.127819" transform="rotate(-0 290.016 87.127819)">连续命中并通过确认</text>
+   </g>
+   <g id="text_16">
+    <g id="patch_22">
+     <path d="M 481.716563 91.756631 
+L 612.791438 91.756631 
+Q 614.735438 91.756631 614.735438 89.812631 
+L 614.735438 78.494569 
+Q 614.735438 76.550569 612.791438 76.550569 
+L 481.716563 76.550569 
+Q 479.772563 76.550569 479.772563 78.494569 
+L 479.772563 89.812631 
+Q 479.772563 91.756631 481.716563 91.756631 
+z
+" style="fill: #ffffff; opacity: 0.96"/>
+    </g>
+    <text style="fill: #a56512; font: 10.8px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="547.254" y="87.127819" transform="rotate(-0 547.254 87.127819)">短时缺测 / 遮挡 / 质量异常</text>
+   </g>
+   <g id="text_17">
+    <g id="patch_23">
+     <path d="M 621.594 210.398231 
+L 729.594 210.398231 
+Q 731.538 210.398231 731.538 208.454231 
+L 731.538 197.136169 
+Q 731.538 195.192169 729.594 195.192169 
+L 621.594 195.192169 
+Q 619.65 195.192169 619.65 197.136169 
+L 619.65 208.454231 
+Q 619.65 210.398231 621.594 210.398231 
+z
+" style="fill: #ffffff; opacity: 0.96"/>
+    </g>
+    <text style="fill: #a33e3e; font: 10.8px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="675.594" y="205.769419" transform="rotate(-0 675.594 205.769419)">缺测时间或协方差超限</text>
+   </g>
+   <g id="text_18">
+    <g id="patch_24">
+     <path d="M 514.854 41.306231 
+L 579.654 41.306231 
+Q 581.598 41.306231 581.598 39.362231 
+L 581.598 28.044169 
+Q 581.598 26.100169 579.654 26.100169 
+L 514.854 26.100169 
+Q 512.91 26.100169 512.91 28.044169 
+L 512.91 39.362231 
+Q 512.91 41.306231 514.854 41.306231 
+z
+" style="fill: #ffffff; opacity: 0.96"/>
+    </g>
+    <text style="fill: #2f7a56; font: 10.8px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="547.254" y="36.677419" transform="rotate(-0 547.254 36.677419)">有效观测恢复</text>
+   </g>
+   <g id="text_19">
+    <g id="patch_25">
+     <path d="M 493.254 281.361431 
+L 601.254 281.361431 
+Q 603.198 281.361431 603.198 279.417431 
+L 603.198 268.099369 
+Q 603.198 266.155369 601.254 266.155369 
+L 493.254 266.155369 
+Q 491.31 266.155369 491.31 268.099369 
+L 491.31 279.417431 
+Q 491.31 281.361431 493.254 281.361431 
+z
+" style="fill: #ffffff; opacity: 0.96"/>
+    </g>
+    <text style="fill: #2f7a56; font: 10.8px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="547.254" y="276.732619" transform="rotate(-0 547.254 276.732619)">重新关联且满足一致性</text>
+   </g>
+   <g id="text_20">
+    <g id="patch_26">
+     <path d="M 386.514 210.398231 
+L 451.314 210.398231 
+Q 453.258 210.398231 453.258 208.454231 
+L 453.258 197.136169 
+Q 453.258 195.192169 451.314 195.192169 
+L 386.514 195.192169 
+Q 384.57 195.192169 384.57 197.136169 
+L 384.57 208.454231 
+Q 384.57 210.398231 386.514 210.398231 
+z
+" style="fill: #ffffff; opacity: 0.96"/>
+    </g>
+    <text style="fill: #2f7a56; font: 10.8px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="418.914" y="205.769419" transform="rotate(-0 418.914 205.769419)">连续确认通过</text>
+   </g>
+   <g id="text_21">
+    <g id="patch_27">
+     <path d="M 526.854 335.824641 
+L 567.654 335.824641 
+Q 569.49 335.824641 569.49 333.988641 
+L 569.49 323.299359 
+Q 569.49 321.463359 567.654 321.463359 
+L 526.854 321.463359 
+Q 525.018 321.463359 525.018 323.299359 
+L 525.018 333.988641 
+Q 525.018 335.824641 526.854 335.824641 
+z
+" style="fill: #fffafa; opacity: 0.96"/>
+    </g>
+    <text style="fill: #a33e3e; font: 10.2px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="547.254" y="331.452984" transform="rotate(-0 547.254 331.452984)">确认失败</text>
+   </g>
+   <g id="text_22">
+    <g id="patch_28">
+     <path d="M 108.234 210.398231 
+L 216.234 210.398231 
+Q 218.178 210.398231 218.178 208.454231 
+L 218.178 197.136169 
+Q 218.178 195.192169 216.234 195.192169 
+L 108.234 195.192169 
+Q 106.29 195.192169 106.29 197.136169 
+L 106.29 208.454231 
+Q 106.29 210.398231 108.234 210.398231 
+z
+" style="fill: #ffffff; opacity: 0.96"/>
+    </g>
+    <text style="fill: #526174; font: 10.8px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="162.234" y="205.769419" transform="rotate(-0 162.234 205.769419)">确认失败或约束不满足</text>
+   </g>
+   <g id="text_23">
+    <g id="patch_29">
+     <path d="M 415.332 395.567831 
+L 501.732 395.567831 
+Q 503.676 395.567831 503.676 393.623831 
+L 503.676 382.305769 
+Q 503.676 380.361769 501.732 380.361769 
+L 415.332 380.361769 
+Q 413.388 380.361769 413.388 382.305769 
+L 413.388 393.623831 
+Q 413.388 395.567831 415.332 395.567831 
+z
+" style="fill: #ffffff; opacity: 0.96"/>
+    </g>
+    <text style="fill: #526174; font: 10.8px 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="458.532" y="390.939019" transform="rotate(-0 458.532 390.939019)">超过最大保持时间</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3793afef84">
+   <rect x="4.32" y="4.32" width="864.9" height="449.064"/>
+  </clipPath>
+ </defs>
+</svg>
