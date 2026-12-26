@@ -90,6 +90,72 @@ def initialize_target(
     )
 
 
+def initialize_target_direct_multimodal(
+    observations,
+    *,
+    target_id: str,
+    track_id: str | None = None,
+) -> InitialOrbitEstimate:
+    """Initialize from paired range/LOS positions without iterative batch LS.
+
+    This causal path is intended for short external-interface scenes where a
+    radar range is available at every detection.  It does not use target truth.
+    The velocity is fitted from the reconstructed positions and corrected from
+    the mean observation time back to the first observation epoch with the
+    same two-body-plus-J2 dynamics used by the tracker.
+    """
+
+    selected = tuple(
+        item for item in observations
+        if item.valid_flag and item.target_id == target_id
+    )
+    if len(selected) < 4:
+        return _failure(target_id, track_id, IODStatus.INSUFFICIENT_OBSERVATIONS)
+    try:
+        epoch, state, diagnostics = multimodal_state_guess(
+            selected,
+            use_range_rate_velocity=False,
+            correct_velocity_to_epoch=True,
+        )
+    except ValueError as exc:
+        return _failure(
+            target_id, track_id, IODStatus.INSUFFICIENT_OBSERVATIONS,
+            message=str(exc),
+        )
+    if np.any(~np.isfinite(state)):
+        return _failure(
+            target_id, track_id, IODStatus.NUMERICAL_FAILURE,
+            message="direct multimodal state contains non-finite values",
+        )
+    position_sigma_m = 100.0
+    velocity_sigma_mps = 25.0
+    covariance = np.diag([
+        position_sigma_m ** 2,
+        position_sigma_m ** 2,
+        position_sigma_m ** 2,
+        velocity_sigma_mps ** 2,
+        velocity_sigma_mps ** 2,
+        velocity_sigma_mps ** 2,
+    ])
+    return InitialOrbitEstimate(
+        target_id=target_id,
+        track_id=track_id or f"track-{target_id}",
+        epoch=epoch,
+        state_eci=state,
+        covariance_eci=covariance,
+        status=IODStatus.SUCCESS,
+        method="MULTIMODAL_DIRECT_KINEMATIC_J2",
+        converged=True,
+        quality_score=1.0 / (1.0 + position_sigma_m),
+        diagnostics={
+            **diagnostics,
+            "positionSigmaM": position_sigma_m,
+            "velocitySigmaMps": velocity_sigma_mps,
+            "truthUsed": False,
+        },
+    )
+
+
 def target_initial_state_from_iod(value: InitialOrbitEstimate) -> TargetInitialState:
     if value.status is not IODStatus.SUCCESS or value.state_eci is None:
         raise ValueError("Only a successful IOD estimate can initialize a target track.")

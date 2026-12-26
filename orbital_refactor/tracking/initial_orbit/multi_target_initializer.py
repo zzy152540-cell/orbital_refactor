@@ -8,7 +8,11 @@ import numpy as np
 from tracking.data_contracts import TargetInitialState
 
 from .data_contracts import InitialOrbitEstimate, IODObservation, IODStatus
-from .initializer import initialize_target, target_initial_state_from_iod
+from .initializer import (
+    initialize_target,
+    initialize_target_direct_multimodal,
+    target_initial_state_from_iod,
+)
 from .observation_buffer import IODBufferConfig, TargetIODObservationBuffer
 
 
@@ -28,10 +32,14 @@ class MultiTargetIODManager:
         track_id_by_target: Mapping[str, str] | None = None,
         buffer_config: IODBufferConfig | None = None,
         initialization_cache: MutableMapping | None = None,
+        use_direct_multimodal_initialization: bool = False,
     ):
         self.track_id_by_target = dict(track_id_by_target or {})
         self.buffer_config = buffer_config or IODBufferConfig()
         self.initialization_cache = initialization_cache
+        self.use_direct_multimodal_initialization = bool(
+            use_direct_multimodal_initialization
+        )
         self._buffers: dict[str, TargetIODObservationBuffer] = {}
         self._initialized: dict[str, TargetInitialState] = {}
         self._last_estimate: dict[str, InitialOrbitEstimate] = {}
@@ -82,8 +90,12 @@ class MultiTargetIODManager:
             ready.append((target_id, observations, cache_key, estimate))
 
         missing = [item for item in ready if item[3] is None]
+        initializer = (
+            initialize_target_direct_multimodal
+            if self.use_direct_multimodal_initialization else initialize_target
+        )
         computed_by_target = {
-            item[0]: initialize_target(
+            item[0]: initializer(
                 item[1],
                 target_id=item[0],
                 track_id=self.track_id_by_target.get(item[0]),

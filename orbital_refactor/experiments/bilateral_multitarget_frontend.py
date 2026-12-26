@@ -47,6 +47,7 @@ from tracking.association.online_tracker import OnlineMultiTargetTracker
 from tracking.association.pipeline import MultiTargetAssociationPipeline
 from tracking.distributed_target_consensus import DistributedTargetConsensus
 from tracking.initial_orbit.multi_target_initializer import MultiTargetIODManager
+from tracking.initial_orbit.observation_buffer import IODBufferConfig
 
 from experiments.multitarget_identity_evaluation import (
     IdentityAwareTrackEvaluator,
@@ -1421,6 +1422,10 @@ def _run_bilateral_online_arm(
     consensus_velocity_refinement_alpha: float | None = None,
     epoch_callback=None,
     iod_initialization_cache: dict | None = None,
+    iod_buffer_config: IODBufferConfig | None = None,
+    use_direct_multimodal_initialization: bool = False,
+    iod_bundle_clustering_gate_m: float | None = None,
+    iod_candidate_spatial_gate_m: float = 100_000.0,
     topology_by_timestamp: Mapping[float, NetworkTopology] | None = None,
     local_filter_history_callback=None,
     process_noise_acceleration_override: float | None = None,
@@ -1482,8 +1487,14 @@ def _run_bilateral_online_arm(
                 frontend.config.association_velocity_sigma_floor_mps
             ),
             autonomous_iod_manager=AutonomousIODManager(
+                spatial_gate_m=iod_candidate_spatial_gate_m,
+                bundle_clustering_gate_m=iod_bundle_clustering_gate_m,
                 iod_manager=MultiTargetIODManager(
                     initialization_cache=iod_initialization_cache,
+                    buffer_config=iod_buffer_config,
+                    use_direct_multimodal_initialization=(
+                        use_direct_multimodal_initialization
+                    ),
                 )
             ),
         ),

@@ -120,6 +120,7 @@ def _assign_units(
                 geometry_key = (
                     column,
                     observation.observer_id,
+                    observation.detection_group_id,
                     "RADAR" if observation.modality == "RADAR" else "LOS",
                 )
                 if prediction[0] is None:

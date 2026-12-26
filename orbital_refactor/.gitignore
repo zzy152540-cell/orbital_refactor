@@ -70,3 +70,11 @@ results/external_acceptance/p08_radar_outage_placement_calibrated_raw_3seed_120s
 .DS_Store
 Thumbs.db
 Desktop.ini
+
+# Local inputs, runtime output and temporary test/figure directories
+/input/**/*.json
+/output/
+/pytest-cache-files-*/
+/.pytest_party_a_check/
+/docs/images/figure3_3_*/
+~$*

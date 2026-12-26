@@ -87,7 +87,11 @@ class AutonomousIODManager:
         )
         if not bundles:
             return ()
-        target_ids = tuple(sorted(self._candidates))
+        initialized_ids = set(self.iod_manager.initialized_states)
+        target_ids = tuple(sorted(
+            target_id for target_id in self._candidates
+            if target_id not in initialized_ids
+        ))
         assignments = {}
         if target_ids:
             costs = np.empty((len(bundles), len(target_ids)))

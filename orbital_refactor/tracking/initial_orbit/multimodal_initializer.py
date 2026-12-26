@@ -4,10 +4,17 @@ from collections import defaultdict
 
 import numpy as np
 
+from orbital_core.dynamics import accel_two_body_j2
+
 from .data_contracts import IODObservation
 
 
-def multimodal_state_guess(observations: tuple[IODObservation, ...]):
+def multimodal_state_guess(
+    observations: tuple[IODObservation, ...],
+    *,
+    use_range_rate_velocity: bool = True,
+    correct_velocity_to_epoch: bool = False,
+):
     """Create a J2000 state guess from paired LOS and range/range-rate data."""
 
     valid = tuple(item for item in observations if item.valid_flag)
@@ -52,7 +59,13 @@ def multimodal_state_guess(observations: tuple[IODObservation, ...]):
         design.append(whitening @ np.hstack((np.eye(3), dt * np.eye(3))))
         values.append(whitening @ position)
     state, *_ = np.linalg.lstsq(np.vstack(design), np.concatenate(values), rcond=None)
-    if range_rate_rows:
+    if correct_velocity_to_epoch:
+        mean_offset = float(np.mean([
+            timestamp - epoch for timestamp, _position, _covariance
+            in position_samples
+        ]))
+        state[3:] -= accel_two_body_j2(state[:3]) * mean_offset
+    if range_rate_rows and use_range_rate_velocity:
         velocity_design = []
         velocity_values = []
         for line, value, variance in range_rate_rows:
